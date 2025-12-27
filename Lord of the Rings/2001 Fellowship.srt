@@ -21,43 +21,9 @@ In the void...
 01:13:13,500 --> 01:13:15,500
 ...death!
 
-
-53
-01:19:13,690 --> 01:19:18,090
-I Arwen, I come to help you
-
-54
-01:19:19,340 --> 01:19:23,490
-Listen to my word, come back to the light
-
-55
-01:19:55,040 --> 01:19:57,760
-Stay with the Hobbits. I will send horses for you
-
-56
-01:19:57,760 --> 01:20:00,240
-I will take him! I am the swifter rider
-
-57
-01:20:00,240 --> 01:20:01,730
-The road is too dangerous
-
-58
-01:20:03,130 --> 01:20:05,670
-Frodo is dying. If I cross the river ...
-
-59
-01:20:05,670 --> 01:20:08,890
-... the power of my people will protect him.
-
-60
-01:20:14,760 --> 01:20:15,720
-As you wish
-
 61
 01:20:24,800 --> 01:20:26,990
 Ride fast Asfaloth, ride fast!
-
 
 70
 01:22:48,000 --> 01:22:50,520
@@ -78,38 +44,6 @@ Flow waters of Loudwater against the Ringwraiths!
 74
 01:24:05,500 --> 01:24:09,590
 Hear my voice. Come back to the light
-
-75
-01:35:46,200 --> 01:35:48,910
-The shadow does not hold sway yet, Aragorn
-
-76
-01:35:49,900 --> 01:35:53,490
-Not over you, not over me
-
-77
-01:36:04,650 --> 01:36:07,890
-Do you remember when we first met?
-
-78
-01:36:11,380 --> 01:36:15,410
-I thought I had strayed into a dream
-
-79
-01:36:16,310 --> 01:36:18,990
-Long years have passed
-
-80
-01:36:20,030 --> 01:36:23,690
-You did not wear the troubles you carry now
-
-81
-01:36:25,530 --> 01:36:27,830
-Do you remember what I told you?
-
-82
-01:38:54,770 --> 01:38:56,170
-In your blood
 
 83
 01:38:59,301 --> 01:39:03,070
@@ -138,10 +72,6 @@ One for the Dark lord on his dark throne...
 89
 01:39:13,070 --> 01:39:17,390
 ...and in the darkness bind them
-
-90
-01:40:44,520 --> 01:40:46,420
-Sit down, Legolas
 
 91
 01:41:26,690 --> 01:41:31,802
@@ -178,15 +108,6 @@ One ring to rule them all...
 99
 01:43:27,790 --> 01:43:29,690
 One ring to rule them all...
-
-
-102
-01:46:19,970 --> 01:46:22,514
-She wanted to protect her child
-
-103
-01:46:24,433 --> 01:46:28,228
-She thought in Rivendell you would be safe
 
 107
 01:55:14,403 --> 01:55:18,572
@@ -232,29 +153,13 @@ Gate of elves...
 02:00:56,600 --> 02:00:58,900
 ...threshold of dwarves!
 
-123
-02:31:20,536 --> 02:31:23,838
-Welcome, Legolas son of Thranduil
-
-124
-02:31:24,213 --> 02:31:27,341
-Our fellowship stands in your debt, Haldir of Lórien
-
-125
-02:31:29,600 --> 02:31:31,699
-Oh, Aragorn of the Dúnedain...
-
-126
-02:31:32,000 --> 02:31:33,800
-...you are known to us
-
 127
 02:32:15,500 --> 02:32:18,270
 We need your protection. The road is too dangerous!
 
 128
 02:32:21,300 --> 02:32:22,700
-I wish we may come with you
+I wish we could come with you
 
 129
 02:32:23,900 --> 02:32:25,600
@@ -262,51 +167,11 @@ We need your support!
 
 130
 02:32:40,000 --> 02:32:41,600
-I wish we may come with you
+I wish we could come with you
 
 131
 02:32:44,340 --> 02:32:45,940
 The road is too dangerous!
-
-153
-02:49:01,820 --> 02:49:03,964
-You are being tracked
-
-154
-02:50:56,293 --> 02:50:57,336
-For her love...
-
-155
-02:50:58,612 --> 02:51:03,867
-...the gift of life of Arwen will fade
-
-156
-02:51:05,018 --> 02:51:06,855
-I wish that she endures...
-
-157
-02:51:07,581 --> 02:51:11,901
-...even if we separate beyond the limits of this world
-
-158
-02:51:14,603 --> 02:51:20,616
-I wish that she sails to Valinor
-
-159
-02:51:45,375 --> 02:51:46,410
-Farewell
-
-160
-02:51:50,689 --> 02:51:53,567
-There is much you have yet to do...
-
-161
-02:51:56,074 --> 02:51:57,367
-...but...
-
-162
-02:52:00,350 --> 02:52:03,510
-...we shall not meet again, Elessar
 
 165
 03:02:40,475 --> 03:02:42,475
